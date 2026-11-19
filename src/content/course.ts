@@ -12,7 +12,7 @@ export const VENUE = `${CITY} · ${STATE}`;
 
 export const APPLY_URL: Record<Modality, string> = {
   presencial: "https://forms.gle/xniCaz9axbyJDorP6",
-  hibrida: "#inscricao",
+  hibrida: "https://forms.gle/XaUqiERFstC1uinu7",
 };
 
 export const modules = [
