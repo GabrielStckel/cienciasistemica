@@ -152,7 +152,10 @@ const HeroSection = () => {
               </div>
               <div className="text-left md:text-left">
                 <p className="text-[10.5px] md:text-[11px] uppercase tracking-wider text-primary-foreground/60 mb-1 md:mb-1 font-body">Formato</p>
-                <p className="font-body font-medium text-[13.5px] leading-snug md:text-sm md:leading-normal">Online + presencial</p>
+                <p className="font-body font-medium text-[13.5px] leading-snug md:text-sm md:leading-normal">
+                  <span className="block">Online +</span>
+                  <span className="block">presencial</span>
+                </p>
               </div>
               <div className="text-left md:text-left">
                 <p className="text-[10.5px] md:text-[11px] uppercase tracking-wider text-primary-foreground/60 mb-1 md:mb-1 font-body">Vagas</p>
