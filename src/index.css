@@ -204,11 +204,11 @@ All colors MUST be HSL.
     -webkit-hyphens: none;
     word-break: normal;
   }
-  /* /presencial no mobile: o texto continua justificado, mas em coluna estreita o justificado
+  /* Páginas presencial e híbrida no mobile: o texto continua justificado, mas em coluna estreita o justificado
      abre buracos entre as palavras. A hifenização em português (lang="pt-BR") quebra palavras
      longas no fim da linha e fecha esses buracos. Desktop (md+) fica exatamente como antes. */
   @media (max-width: 767px) {
-    .page-presencial :where(header, section) p:not([class*="font-display"]):not([class*="uppercase"]):not([class*="tabular-nums"]) {
+    :is(.page-presencial, .page-hibrida) :where(header, section) p:not([class*="font-display"]):not([class*="uppercase"]):not([class*="tabular-nums"]) {
       hyphens: auto;
       -webkit-hyphens: auto;
       hyphenate-limit-chars: 7 3 3;

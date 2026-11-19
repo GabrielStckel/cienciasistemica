@@ -1,0 +1,1 @@
+- Keep modality-specific sections separate and reuse modality-neutral sections so each course page can evolve without changing the other.

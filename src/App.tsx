@@ -6,6 +6,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { track } from "@/lib/analytics";
 import Presencial from "./pages/Presencial.tsx";
+import Hibrida from "./pages/Hibrida.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 /*
@@ -52,6 +53,7 @@ const App = () => {
           <Route path="/presencial" element={<Presencial />} />
           {/* Desativada: quem abrir /turma2026 vai para a página principal */}
           <Route path="/turma2026" element={<ToHome />} />
+          <Route path="/hibrida" element={<Hibrida />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

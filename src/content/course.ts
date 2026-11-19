@@ -36,7 +36,7 @@ export const schedule: Record<Modality, string[]> = {
   ],
   hibrida: [
     "2027-01-30", "2027-02-27", "2027-03-13", "2027-04-24", "2027-05-29",
-    "2027-06-26", "2027-07-24", "2027-08-28", "2027-09-25", "2027-10-30",
+    "2027-06-26", "2027-07-24", "2027-08-14", "2027-09-25", "2027-10-30",
   ],
 };
 
@@ -122,6 +122,7 @@ export const modalities: ModalityCard[] = [
   {
     id: "hibrida",
     tag: "Turma híbrida",
+    badge: "Vagas limitadas",
     title: "Híbrida",
     pitch:
       "Para quem mora longe ou não consegue estar presente todos os meses: parte dos módulos online ao vivo, com encontros presenciais nos momentos-chave da formação.",
