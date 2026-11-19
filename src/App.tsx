@@ -24,6 +24,12 @@ const ToHome = () => {
   return <Navigate to={{ pathname: "/", search, hash }} replace />;
 };
 
+/** Leva da grafia "hibrido" para /hibrida mantendo os parâmetros da URL (utm, src, sck) e a âncora. */
+const ToHibrida = () => {
+  const { search, hash } = useLocation();
+  return <Navigate to={{ pathname: "/hibrida", search, hash }} replace />;
+};
+
 const queryClient = new QueryClient();
 
 const useCtaTracking = () => {
@@ -54,6 +60,7 @@ const App = () => {
           {/* Desativada: quem abrir /turma2026 vai para a página principal */}
           <Route path="/turma2026" element={<ToHome />} />
           <Route path="/hibrida" element={<Hibrida />} />
+          <Route path="/hibrido" element={<ToHibrida />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
