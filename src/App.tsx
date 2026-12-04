@@ -8,6 +8,8 @@ import { track } from "@/lib/analytics";
 import Presencial from "./pages/Presencial.tsx";
 import Hibrida from "./pages/Hibrida.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import Privacidade from "./pages/Privacidade.tsx";
+import Termos from "./pages/Termos.tsx";
 
 /*
  * PÁGINAS DESATIVADAS (código guardado em src/pages, não foi apagado nada):
@@ -28,6 +30,12 @@ const ToHome = () => {
 const ToHibrida = () => {
   const { search, hash } = useLocation();
   return <Navigate to={{ pathname: "/hibrida", search, hash }} replace />;
+};
+
+/** Leva de /politica-de-privacidade para /privacidade mantendo os parâmetros da URL e a âncora. */
+const ToPrivacidade = () => {
+  const { search, hash } = useLocation();
+  return <Navigate to={{ pathname: "/privacidade", search, hash }} replace />;
 };
 
 const queryClient = new QueryClient();
@@ -61,6 +69,9 @@ const App = () => {
           <Route path="/turma2026" element={<ToHome />} />
           <Route path="/hibrida" element={<Hibrida />} />
           <Route path="/hibrido" element={<ToHibrida />} />
+          <Route path="/privacidade" element={<Privacidade />} />
+          <Route path="/termos" element={<Termos />} />
+          <Route path="/politica-de-privacidade" element={<ToPrivacidade />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

@@ -1,4 +1,5 @@
 import { Instagram } from "lucide-react";
+import { Link } from "react-router-dom";
 import { track } from "@/lib/analytics";
 
 const CtaSection = () => (
@@ -41,6 +42,11 @@ const CtaSection = () => (
         </div>
         <p className="text-primary-foreground/50 text-xs font-body text-center" style={{ hyphens: "none" }}>
           © {new Date().getFullYear()} Jonas Peres · Formação em Ciência Sistêmica
+        </p>
+        <p className="text-primary-foreground/50 text-xs font-body text-center" style={{ hyphens: "none" }}>
+          <Link to="/privacidade" className="hover:text-primary-foreground/80 transition-colors">Política de Privacidade</Link>
+          {" · "}
+          <Link to="/termos" className="hover:text-primary-foreground/80 transition-colors">Termos de Uso</Link>
         </p>
       </div>
     </div>
