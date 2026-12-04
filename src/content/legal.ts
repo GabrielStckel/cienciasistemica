@@ -1,13 +1,13 @@
 /**
  * Textos legais do site (Política de Privacidade e Termos de Uso).
- * Dados da empresa: trocar só aqui. Enquanto RAZAO_SOCIAL e CNPJ estiverem entre colchetes, a página não deve ser publicada.
+ * Dados da empresa (cartão CNPJ emitido em 13/10/2026): trocar só aqui.
  */
 
 export const EMPRESA = {
-  razaoSocial: "[RAZÃO SOCIAL]",
-  cnpj: "[CNPJ]",
+  razaoSocial: "Antiparadigma Treinamentos e Consultorias LTDA",
+  cnpj: "65.817.161/0001-18",
   email: "contato@antiparadigma.com.br",
-  cidade: "Balneário Camboriú, Santa Catarina",
+  cidade: "Rio Grande, Rio Grande do Sul",
 };
 
 export const ATUALIZADO_EM = "4 de dezembro de 2026";
