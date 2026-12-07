@@ -1,5 +1,6 @@
 import SectionTitle from "@/components/turma2026/SectionTitle";
-import { modalities, specsFor, APPLY_URL } from "@/content/course";
+import { modalities, specsFor } from "@/content/course";
+import { applyHref } from "@/lib/apply-href";
 import { track } from "@/lib/analytics";
 
 const ApplicationSection = () => {
@@ -82,7 +83,7 @@ const ApplicationSection = () => {
             <p className="text-[13px] text-muted-foreground font-body mt-1">{presencial.price.note}</p>
 
             <a
-              href={APPLY_URL.presencial}
+              href={applyHref("presencial")}
               data-analytics="apply"
               onClick={() => track("apply_click", { modality: "presencial", source: "presencial_page" })}
               className="btn-primary w-full mt-5"

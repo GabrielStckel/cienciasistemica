@@ -1,5 +1,6 @@
 import SectionTitle from "./SectionTitle";
-import { modalities, specsFor, APPLY_URL } from "@/content/course";
+import { modalities, specsFor } from "@/content/course";
+import { applyHref } from "@/lib/apply-href";
 import { track } from "@/lib/analytics";
 
 const ModalitiesSection = () => (
@@ -83,7 +84,7 @@ const ModalitiesSection = () => (
               <p className="text-[13px] text-muted-foreground font-body mt-1">{m.price.note}</p>
 
               <a
-                href={APPLY_URL[m.id]}
+                href={applyHref(m.id)}
                 data-analytics="apply"
                 onClick={() => track("apply_click", { modality: m.id })}
                 className="btn-primary w-full mt-5"

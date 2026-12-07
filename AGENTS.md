@@ -1,1 +1,3 @@
 - Keep modality-specific sections separate and reuse modality-neutral sections so each course page can evolve without changing the other.
+- Tracking IDs and form prefill config live only in src/content/tracking.ts; scripts load via initTracking() in src/lib/analytics.ts, never as static tags in index.html, so an empty ID loads nothing.
+- Links to the application form use applyHref() from src/lib/apply-href.ts, not APPLY_URL directly, so the visit origin can be prefilled.

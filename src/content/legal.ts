@@ -10,7 +10,7 @@ export const EMPRESA = {
   cidade: "Rio Grande, Rio Grande do Sul",
 };
 
-export const ATUALIZADO_EM = "4 de dezembro de 2026";
+export const ATUALIZADO_EM = "7 de dezembro de 2026";
 
 export type Secao = { titulo: string; paragrafos?: string[]; itens?: string[] };
 
@@ -50,8 +50,8 @@ export const privacidade: Secao[] = [
     titulo: "5. Com quem compartilhamos",
     paragrafos: ["Não vendemos os seus dados. Eles são compartilhados apenas com serviços que usamos para operar a formação, e só na medida do necessário:"],
     itens: [
-      "Google (formulários, planilhas, e-mail e análise de acesso ao site);",
-      "Meta (Instagram, Facebook e WhatsApp), incluindo os formulários de cadastro dos anúncios e a nossa comunidade;",
+      "Google (formulários, planilhas, e-mail, análise de acesso ao site e medição de anúncios no Google Ads);",
+      "Meta (Instagram, Facebook e WhatsApp), incluindo os formulários de cadastro dos anúncios, a medição de anúncios pelo Pixel da Meta e a nossa comunidade;",
       "plataformas de pagamento e de emissão de nota fiscal, quando houver matrícula;",
       "autoridades públicas, quando a lei exigir.",
     ],
